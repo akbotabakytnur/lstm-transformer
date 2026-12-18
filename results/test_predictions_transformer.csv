@@ -1,0 +1,101 @@
+﻿id,author_id,lang,text,label,pred_label,correct
+1,u1,ru,"Хорошие наушники, второй год пользуюсь, работают исправно.",positive,positive,True
+2,u2,ru,"отличные наушники,пришли целые и в хорошей упаковке",positive,delivery,False
+3,u3,ru,"Отличные подушки,удобные,хорошо сшиты. Пришли в хорошей упаковке",positive,delivery,False
+4,u4,ru,"Подушки просто супер👍👍👍!!!! Спасибо продавцу за мой удобный сон😉!!! Качество пошива на высоте👍!!!! Заказала две, потом ещё две подруге. Нашей радости нет предела!!! Удобно уютно с спокойно , в прямом смысле слова, не хочется отрывать голову от подушки♥️",positive,quality,False
+5,u5,ru,Всё отлично рекомендую спасибо большое продавцу,positive,positive,True
+6,u6,kk,"Курьер тез жеткізіп берді, рақмет. Шум жоқ, жақсы жұмыс істеп тұр.ұнады, рақмет",positive,positive,True
+7,u7,kk,"Каспий дүкеніне рақмет, уақытында келді, дауысы қатты емес, жылдамдығы жақсы.",positive,quality,False
+8,u8,kk,Тапсырысты бір күнде жеткізіп берді! Рақмет! Отзывтарына қарап алдым! Бұйыртса ұзақ қызмет етеді деп үміттенеміз,positive,positive,True
+9,u9,kk,"Өте әдемі, сапалы түрде келді, рақмет",positive,positive,True
+10,u10,kk,"Ұнады, керемет.",positive,positive,True
+11,u11,ru,Отличные подушки!!! Беру не первый раз,positive,positive,True
+12,u12,ru,"Хорошие подушки , взяла на подарок 🎁.",positive,positive,True
+13,u13,ru,"Товар очень хороший, была довольна покупкой, советую, оправдал ожидания, Благодарю продавца🥰🥰🥰",positive,positive,True
+14,u14,ru,Подушки классные позже ещё закажу . Рекомендую,positive,positive,True
+15,u15,kk,"Қатты ұнады, түсі де дәл суреттегідей.",positive,quality,False
+16,u16,kk,"Күшті, рақмет, қатты ұнады. 2 заказ бердім.",positive,positive,True
+17,u17,mixed,"Ұнады, прям размер в размер",positive,positive,True
+18,u18,mixed,"Тройка екен, размер идеальный, ткань мягкая к телу",positive,positive,True
+19,u19,kk,"Маған ұнады, жақсы келді.",positive,positive,True
+20,u20,mixed,"Бір размер үлкен алдым, дәл келді, материалы күшті, эстетичный.",positive,quality,False
+21,u21,kk,"Уақытынан бұрын келді. Маған ұнады, екінші рет алып тұрмын.",delivery,positive,False
+22,u22,ru,"Вроде оригинал, спасибо за быструю доставку.",delivery,delivery,True
+23,u23,ru,Товар пришёл разбитый,delivery,positive,False
+24,u24,ru,"Ноутбук хороший, а ставлю одну звезду, потому что долго шёл заказ, поэтому одна звезда.",delivery,positive,False
+25,u25,ru,"Шикарный, отличный капучинатор. И доставили очень быстро, раньше срока.",delivery,delivery,True
+26,u26,ru,Коробка пришла помятая и порвана.,delivery,positive,False
+27,u27,kk,товарды 1 апта күттім,delivery,positive,False
+28,u28,ru,"доставили быстро,даже раньше времени",delivery,delivery,True
+29,u29,ru,заказ пришел разбитый,delivery,positive,False
+30,u30,ru,ожидала больше десяти дней,delivery,positive,False
+31,u31,mixed,"товар ұнады,ожидание ұзақ екен",delivery,positive,False
+32,u32,kk,курьер тез әкелді,delivery,positive,False
+33,u33,ru,очень долгое ожидание больше двух недель,delivery,quality,False
+34,u34,ru,"ждала посылку очень долго,не буду больше заказыввать",delivery,positive,False
+35,u35,ru,заказала 15-е пришла только 30-е,delivery,positive,False
+36,u36,ru,пришел весь мятый,delivery,positive,False
+37,u37,ru,испортили товар при перевозке,delivery,positive,False
+38,u38,kk,стакандар сынып қалған,delivery,positive,False
+39,u39,mixed,"Ұнады, бірақ көп күттім.",delivery,positive,False
+40,u40,kk,тез әкелді,delivery,positive,False
+41,u41,ru,"Я заказывала 2 геля для бровей, пришёл всего лишь один.",wrong_item,positive,False
+42,u42,ru,"Пришел не запечатанный, не знаю даже использованный наверное, потому что полу пустой и запах странный",wrong_item,positive,False
+43,u43,ru,Пришла пустая.,wrong_item,positive,False
+44,u44,kk,Жұмыс жасамайтын товар салып жіберген! Ужас просто!!!,wrong_item,positive,False
+45,u45,ru,"Заказывала черный, прислали розовый. Слабая крышка для батареек.",wrong_item,quality,False
+46,u46,ru,Опять пришел брак. Уже 2 раз.,wrong_item,quality,False
+47,u47,ru,"Заказывала наушники, опираясь на отзывы. Пришел брак - левый наушник не работает (хоть кейс и стоял на зарядке час)",wrong_item,quality,False
+48,u48,ru,пришел не тот размер,wrong_item,wrong_item,True
+49,u49,ru,"Очень маломерки даже не на размер а на 3 размера, слов нет конечно",wrong_item,positive,False
+50,u50,kk,Размер кішкентай.,wrong_item,positive,False
+51,u51,ru,Великоват дочери. Не подошел.,wrong_item,positive,False
+52,u52,ru,"Товар конечно хороший, но мне положили на размер больше.",wrong_item,positive,False
+53,u53,ru,Заказала с капюшоном а пришол без капюшона и карманов очень жаль,wrong_item,positive,False
+54,u54,ru,"Сразу не увидела , дырка на кофте , синтетик",wrong_item,positive,False
+55,u55,ru,"мне приехала кофта с небольшим браком, просто маленькое пятно.",wrong_item,quality,False
+56,u56,ru,"на футболке была затяжка, сразу не заметили, увидели уже в примерочной. продавец отказывается возвращать деньги",wrong_item,positive,False
+57,u57,ru,Кофта пришла с маленькими пятнашками,wrong_item,positive,False
+58,u58,ru,"Заказал белые, пришли черные.",wrong_item,quality,False
+59,u59,ru,Размер вообще не соответствует описанию. Не рекомендую.,wrong_item,positive,False
+60,u60,ru,": Заказала 56 размер, на свой 48-50 размер. Он слишком в обтяг и маленького размера.",wrong_item,positive,False
+61,u61,mixed,"Просто ужас, ішіндегі гель қатып қалған и белые пятна оставляет на бровях, не заказывайте в этом магазине.",quality,quality,True
+62,u62,ru,"Хотела бы похвалить, да не за что. Товар некачественный, кисточка болтается, мягкая, гель совсем никакой, разочарована. Один плюс — маску положили",quality,quality,True
+63,u63,ru,"Гель этот самый лучший фиксатор, что я пробовала. Довольна тем, как держит форму намертво",quality,positive,False
+64,u64,ru,Качество супер,quality,quality,True
+65,u65,ru,"Не фиксирует, подделка.",quality,positive,False
+66,u66,ru,"Очень сильно сыпется шерсть , она везде… невозможно носить такую вещь. И чистила, и стирала… все бестолку. Не рекомендую.",quality,positive,False
+67,u67,kk,"Ұнамады, сапасы нашар..",quality,quality,True
+68,u68,kk,"Бір наушник істемейді, пайдаланылған сияқты беті қыжылған, бетіндегі сағаттың уақытын көрсетпейді.",quality,quality,True
+69,u69,mixed,"Алып едім, наушник жұмыс істемейді вапше.",quality,positive,False
+70,u70,kk,"Сапасы онша емес, зарядка алмайды, сағат әлі қосылмайды, экран, наушник тез өтіріп қалады, заряд алуға не тұрады, мусорға тастадым",quality,quality,True
+71,u71,ru,"Часы не работают, не заряжаются",quality,quality,True
+72,u72,mixed,"Зарядкасы тез отырады, дұрыс жұмыс жасамайды.",quality,quality,True
+73,u73,ru,Чуть-чуть лагает.,quality,positive,False
+74,u74,mixed,"Сапасы супер, уақытында келді.",quality,positive,False
+75,u75,ru,Чайник перестал работать на второй же день после покупки сам по себе.,quality,positive,False
+76,u76,ru,"Очень сильно пенится,щипит жёстко глаза,ничего не смывает! ужасно вообще!",quality,quality,True
+77,u77,ru,"Беру не первый раз.но в этот раз качество на нуле.карандаш водостойкий вообще не смывается, только размазывается по глазам.",quality,quality,True
+78,u78,ru,"Хорошая книга. Интересная .Сделана качественно, приятно пахнет. Нет дефектов",quality,quality,True
+79,u79,ru,Свою функцию выполняет,quality,positive,False
+80,u80,ru,"отличное качество печати, приятный цвет обложки",quality,quality,True
+81,u81,kk,"Кішкентай екен, бағасына сәйкес емес.",price_value,positive,False
+82,u82,ru,За такую цену устраивает,price_value,price_value,True
+83,u83,ru,"Слишком дорого для такой кофты,ткань такая,что после стирки края не обработанные сильно скрутятся,мне не понравилась,как то дёшево выглядит",price_value,price_value,True
+84,u84,kk,сапасы багасына сәйкес емес,price_value,quality,False
+85,u85,ru,можно было получше за такую цену,price_value,price_value,True
+86,u86,ru,"так себе качество,но за такую цену устраивает",price_value,price_value,True
+87,u87,mixed,бағасы қымбат качествасы онша емес,price_value,quality,False
+88,u88,ru,приемлимо за такую цену,price_value,price_value,True
+89,u89,ru,очень дорогоо,price_value,price_value,True
+90,u90,kk,ужасная качество за такую цену,price_value,price_value,True
+91,u91,kk,сапасы бағасына сай,price_value,positive,False
+92,u92,kk,арзан және сапалы,price_value,positive,False
+93,u93,kk,өте қымбат,price_value,positive,False
+94,u94,ru,"Маленький, не стоит этих денег",price_value,price_value,True
+95,u95,ru,Цена товара не соответствует наполнению.,price_value,price_value,True
+96,u96,ru,своих денет не стоит,price_value,price_value,True
+97,u97,ru,Дешевый материал… ну за такую цену и стоило ожидать,price_value,price_value,True
+98,u98,ru,непонятно за что столько денег.,price_value,price_value,True
+99,u99,ru,"не стоит своих денег, очень, очень маленький, возврат",price_value,price_value,True
+100,u100,ru,В магазине дешевле.,price_value,price_value,True
